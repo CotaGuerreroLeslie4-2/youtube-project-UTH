@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+ENV/
+
+# Django
+*.log
+db.sqlite3
+/media
+/staticfiles
+
+# YouTube Credentials (CRÍTICO)
+client_secrets.json
+token.pickle
+*.json
+!client_secrets_TEMPLATE.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+client_secrets.json
+.env
+db.sqlite3
+__pycache__/
